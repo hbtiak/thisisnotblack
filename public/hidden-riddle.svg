@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="65%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#02040a"/>
+    </radialGradient>
+    <radialGradient id="globeGlass" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#1e3a8a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="baseWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="50%" stop-color="#44403c"/>
+      <stop offset="100%" stop-color="#1c1917"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bgGlow)"/>
+
+  <!-- Snow Globe Base -->
+  <path d="M185 455 L415 455 L435 505 Q300 525 165 505 Z" fill="url(#baseWood)" stroke="#78716c" stroke-width="2"/>
+  <ellipse cx="300" cy="455" rx="115" ry="14" fill="#292524" stroke="#78716c" stroke-width="1.5"/>
+
+  <!-- Glass Sphere -->
+  <circle cx="300" cy="285" r="185" fill="url(#globeGlass)" stroke="#93c5fd" stroke-width="2.5" stroke-opacity="0.6"/>
+
+  <!-- Snowy Ground Inside Globe -->
+  <path d="M132 365 Q220 335 300 355 Q380 375 468 365 A185 185 0 0 1 132 365 Z" fill="#e2e8f0" opacity="0.9"/>
+
+  <!-- Tiny Pine Trees -->
+  <polygon points="225,355 245,285 265,355" fill="#0f172a"/>
+  <polygon points="228,325 245,270 262,325" fill="#1e293b"/>
+  <polygon points="335,360 358,275 381,360" fill="#0f172a"/>
+  <polygon points="340,325 358,255 376,325" fill="#1e293b"/>
+
+  <!-- Tiny Cabin -->
+  <rect x="278" y="325" width="44" height="32" fill="#1e1b18"/>
+  <polygon points="272,325 300,302 328,325" fill="#451a03"/>
+  <rect x="294" y="335" width="12" height="12" fill="#fbbf24"/>
+
+  <!-- Swirling Snowflakes -->
+  <g fill="#ffffff" opacity="0.85">
+    <circle cx="210" cy="210" r="3"/>
+    <circle cx="260" cy="175" r="2.5"/>
+    <circle cx="315" cy="195" r="3.5"/>
+    <circle cx="370" cy="220" r="2.5"/>
+    <circle cx="290" cy="240" r="2"/>
+    <circle cx="240" cy="255" r="3"/>
+    <circle cx="345" cy="250" r="2.5"/>
+    <circle cx="195" cy="280" r="2"/>
+    <circle cx="400" cy="285" r="3"/>
+    <circle cx="305" cy="145" r="2.5"/>
+  </g>
+
+  <!-- Glass Specular Highlight -->
+  <path d="M175 190 A145 145 0 0 1 275 125" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+</svg>
